@@ -1,25 +1,25 @@
  
  	
-Shop information
+Cookie Café Information
 
-Baker: Mr. ALEX KOH (Exquisite 3-star Michelin star bakery chef)
-Time open: Everyday from 9am to 6pm (Except wednesday)
-Order and delivery service chatbot link: (https://www.cakeshop.com)
+Baker: Ms. AZLIN FAREYNA (Award-winning pastry chef, renowned for artisanal cookies) 
+Time open: Everyday from 10am to 8pm (Closed on Monday)
+Order and delivery service chatbot link: (https://www.cookiecafe.com)
 
-Location: Street - Jalan Tinju 13/50, Seksyen 13, 40100 Shah Alam State/province/area - Selangor Zip code - 42600
-Phone Number: +60 19-439 5991
+Location: Jalan Pusat Bandar 5, Seksyen 7, 40000 Shah Alam State/province/area - Selangor Zip code - 42700
+Phone Number: +60 12-616 1289
 
-Cake flavours: Chocolate (Available) Vanilla (Available) Strawberry (Unavailable) Blueberry (Unavailable)
-Icing flavours: Chocolate (Available) Vanilla (UnAvailable) Mint (Available) Strawberry (Available) Blueberry (Available)
+Cookie flavours: Chocolate Chip (Available) Double Chocolate (Available) Oatmeal Raisin (Unavailable) Peanut Butter (Unavailable) Matcha White Chocolate (Available) Red Velvet (Available)
+Icing flavours: Chocolate drizzle (Available) Vanilla glaze (Available) Caramel (Unavailable) Strawberry glaze (Available) Nuts & seeds mix (Available)
 
-Sizes & Pricing: Round cake 6 inch diameter - 30RM (40RM with icing) Round cake 10 inch diameter - 80RM (95RM with icing) Round cake 12 inch diameter - 115RM (132RM with icing) Square cake 6x6 inch size - 40RM (52RM with icing) Square cake 8x8 inch size - 70RM (88RM with icing) Rectangle cake 6x8 inch size - 50RM (65RM with icing) Rectangle cake 8x12 inch size - 100RM (125RM with icing) Height is 4 inch for all cakes.
-Icing: Icing is applied around each cake (except bottom part)
+Small pack (6 cookies) – 18RM (22RM with topping) Medium pack (12 cookies) – 32RM (40RM with topping) Large pack (24 cookies) – 60RM (75RM with topping) Cookie cake (8-inch round) – 85RM (100RM with topping) Cookie cake (10-inch round) – 120RM (140RM with topping
 
-Ordering process: Specify cake tier number (accept 1 to 3) For each cake, specify which cake and icing flavour If cake tier is more than 1, lower cake must have bigger size than upper ones Cake tier cannot have different shapes.
-Ingredients: All-purpose flour, granulated sugar, baking powder, baking soda, eggs, milk, vegetable oil, vanilla extract. (Made from scratch, all locally sourced ingredients)
-Programs: No cake workshop or decoration classes No loyalty program (will soon be implemented) No refunds and returns.
-Promotions: [Chocolate Spree] Chocolate cake 20% off (End at 29th March)
+Ordering process: Specify pack size or cookie cake size Choose cookie flavour(s) and topping(s) Maximum 2 flavours per pack (for variety) Cookie cakes can only have one flavour per cake All cookies baked fresh daily with locally sourced ingredients
+Ingredients: Premium flour, brown sugar, butter, eggs, baking soda, chocolate chips, milk,, vanilla extract. (Made from scratch, all locally sourced ingredients)
+Programs: No cookie workshop (coming soon) No loyalty program (will be introduced later) No refunds or returns
+Promotions:[Sweet Deal] Buy 12 cookies, get 6 free (Valid until 15th April)
 Tax: 8% SST
 
-Others: No vegan/free gluten options Order can be made via phone/chatbot (or coming to place) Deposit is 80% of the total price Do not accept any form of cash Tasting appointment can just come to the place directly Doesn't accept order issues, if any issue on orders, tell them to contact customer service via phone number.
-Other products: Candle (2RM for each candle) Lighter for candle (3RM) Plastic plates (2RM per 12 plates) Plastic utensils (spoon & fork) 1RM per tool Plastic knife to cut cake (2.5RM)# chatbot
+Others
+No vegan/gluten-free options (future plans) Orders via phone/chatbot or walk-in Deposit: 70% of total price for cookie cakes Cash not accepted (card/e-wallet only) Tasting samples available in-store daily For order issues, contact customer service via phone number
+Other products: Coffee (Hot/Cold) – 8RM per cup Tea (Hot/Cold) – 6RM per cup Milkshakes – 12RM per cup Gift box packaging – 5RM per box Reusable cookie jar – 15RM # chatbot
