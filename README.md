@@ -2,9 +2,9 @@
  	
 Shop information
 
-Baker: Mr. ALEX KOH (Exquisite 3-star Michelin star bakery chef)
-Time open: Everyday from 9am to 6pm (Except wednesday)
-Order and delivery service chatbot link: (https://www.cakeshop.com)
+Baker: Ms. AZLIN FAREYNA (Award-winning pastry chef, renowned for artisanal cookies)
+Time open: Everyday from 10am to 8pm (Closed on Monday)
+Order and delivery service chatbot link: (https://www.cookiecafe.com) 
 
 Location: Street - Jalan Tinju 13/50, Seksyen 13, 40100 Shah Alam State/province/area - Selangor Zip code - 42600
 Phone Number: +60 19-439 5991
